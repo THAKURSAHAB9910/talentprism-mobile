@@ -1,5 +1,11 @@
 # TalentPrism AI (SkillProof Mobile Engine)
 
+[![Live Mobile App](https://img.shields.io/badge/Live_App-Open_TalentPrism_AI-06B6D4?style=for-the-badge&logo=expo&logoColor=white)](https://thakursahab9910.github.io/talentprism-mobile/)
+[![GitHub Pages](https://img.shields.io/badge/Deployment-GitHub_Pages_24%2F7-10B981?style=for-the-badge&logo=github&logoColor=white)](https://thakursahab9910.github.io/talentprism-mobile/)
+
+### 🌐 Live Application Link:
+👉 **[https://thakursahab9910.github.io/talentprism-mobile/](https://thakursahab9910.github.io/talentprism-mobile/)**
+
 > “A resume tells us what a candidate claims. SkillProof shows where the evidence comes from, what remains uncertain, and what an aggregate score may be hiding.”
 
 **TalentPrism AI Mobile** is a production-grade, touch-optimized **React Native Expo** mobile recruitment intelligence app designed for recruiters, hiring managers, and technical interviewers on iOS, Android, and mobile web.
